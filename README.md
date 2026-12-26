@@ -1,4 +1,4 @@
-# smart_medicine_reminder
+
 ## Smart Medicine Reminder
 An Arduino project that reminds people when it's time to take their medicine.
 
